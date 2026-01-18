@@ -1,0 +1,80 @@
+[
+
+
+    {"identifier": "name", "zoppyIdentifier": "name" },
+    {"identifier": "phone", "zoppyIdentifier": "phone" },
+    {"identifier": "email", "zoppyIdentifier": "email" },
+    {"identifier": "birthDate", "zoppyIdentifier": "birthDate" },
+    {"identifier": "postcode", "zoppyIdentifier": "postcode" },
+    {"identifier": "state", "zoppyIdentifier": "state" },
+    {"identifier": "city", "zoppyIdentifier": "city" },
+    {"identifier": "neighborhood", "zoppyIdentifier": "neighborhood" },
+    {"identifier": "street", "zoppyIdentifier": "street" },
+    {"identifier": "number", "zoppyIdentifier": "number" },
+    {"identifier": "complement", "zoppyIdentifier": "complement"},
+
+   {
+      "identifier":"productName",
+      "zoppyIdentifier":"productName"
+   },
+   {
+      "identifier":"productIdentifier",
+      "zoppyIdentifier":"productIdentifier"
+   },
+   {
+      "identifier":"price",
+      "zoppyIdentifier":"price"
+   },
+   {
+      "identifier":"quantity",
+      "zoppyIdentifier":"quantity"
+   },
+   {
+      "identifier":"categories",
+      "zoppyIdentifier":"categories"
+   },
+   {
+      "identifier":"orderIdentifier",
+      "zoppyIdentifier":"orderIdentifier"
+   },
+   {
+      "identifier":"orderStatus",
+      "zoppyIdentifier":"orderStatus"
+   },
+   {
+      "identifier":"couponCode",
+      "zoppyIdentifier":"couponCode"
+   },
+   {
+      "identifier":"sellerEmail",
+      "zoppyIdentifier":"sellerEmail"
+   },
+   {
+      "identifier":"sellerName",
+      "zoppyIdentifier":"sellerName"
+   },
+   {
+      "identifier":"storeName",
+      "zoppyIdentifier":"storeName"
+   },
+   {
+      "identifier":"storeId",
+      "zoppyIdentifier":"storeId"
+   },
+   {
+      "identifier":"total",
+      "zoppyIdentifier":"total"
+   },
+   {
+      "identifier":"discount",
+      "zoppyIdentifier":"discount"
+   },
+   {
+      "identifier":"shipping",
+      "zoppyIdentifier":"shipping"
+   },
+   {
+      "identifier":"createdAt",
+      "zoppyIdentifier":"createdAt"
+   }
+]

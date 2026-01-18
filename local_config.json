@@ -1,0 +1,170 @@
+[
+  {
+    "identifier": "nome_completo",
+    "zoppyIdentifier": "name"
+  },
+  {
+    "identifier": "telefone",
+    "zoppyIdentifier": "phone"
+  },
+  {
+    "identifier": "email_cliente",
+    "zoppyIdentifier": "email"
+  },
+  {
+    "identifier": "data_nascimento",
+    "zoppyIdentifier": "birthDate"
+  },
+  {
+    "identifier": "cep",
+    "zoppyIdentifier": "postcode"
+  },
+  {
+    "identifier": "estado",
+    "zoppyIdentifier": "state"
+  },
+  {
+    "identifier": "cidade",
+    "zoppyIdentifier": "city"
+  },
+  {
+    "identifier": "bairro",
+    "zoppyIdentifier": "neighborhood"
+  },
+  {
+    "identifier": "rua",
+    "zoppyIdentifier": "street"
+  },
+  {
+    "identifier": "numero_endereco",
+    "zoppyIdentifier": "number"
+  },
+  {
+    "identifier": "complemento",
+    "zoppyIdentifier": "complement"
+  },
+  {
+    "identifier": "nome_produto",
+    "zoppyIdentifier": "productName"
+  },
+  {
+    "identifier": "codigo_produto",
+    "zoppyIdentifier": "productIdentifier"
+  },
+  {
+    "identifier": "preco",
+    "zoppyIdentifier": "price"
+  },
+  {
+    "identifier": "quantidade",
+    "zoppyIdentifier": "quantity"
+  },
+  {
+    "identifier": "categorias",
+    "zoppyIdentifier": "categories"
+  },
+  {
+    "identifier": "codigo_pedido",
+    "zoppyIdentifier": "orderIdentifier"
+  },
+  {
+    "identifier": "status_pedido",
+    "zoppyIdentifier": "orderStatus"
+  },
+  {
+    "identifier": "codigo_cupom",
+    "zoppyIdentifier": "couponCode"
+  },
+  {
+    "identifier": "email_vendedor",
+    "zoppyIdentifier": "sellerEmail"
+  },
+  {
+    "identifier": "nome_vendedor",
+    "zoppyIdentifier": "sellerName"
+  },
+  {
+    "identifier": "nome_loja",
+    "zoppyIdentifier": "storeName"
+  },
+  {
+    "identifier": "id_loja",
+    "zoppyIdentifier": "storeId"
+  },
+  {
+    "identifier": "valor_total",
+    "zoppyIdentifier": "total"
+  },
+  {
+    "identifier": "desconto",
+    "zoppyIdentifier": "discount"
+  },
+  {
+    "identifier": "frete",
+    "zoppyIdentifier": "shipping"
+  },
+  {
+    "identifier": "data_criacao",
+    "zoppyIdentifier": "createdAt"
+  },
+  {
+    "customField": {
+      "name": "codigo_cliente",
+      "valueType": "STRING"
+    }
+  },
+  {
+    "customField": {
+      "name": "pontos_fidelidade",
+      "valueType": "NUMBER"
+    }
+  },
+  {
+    "customField": {
+      "name": "data_cadastro",
+      "valueType": "DATE"
+    }
+  },
+  {
+    "customField": {
+      "name": "cliente_premium",
+      "valueType": "BOOLEAN"
+    }
+  },
+  {
+    "customField": {
+      "name": "observacoes",
+      "valueType": "STRING"
+    }
+  },
+  {
+    "customField": {
+      "name": "numero_pedidos",
+      "valueType": "NUMBER"
+    }
+  },
+  {
+    "customField": {
+      "name": "ultima_compra",
+      "valueType": "DATE"
+    }
+  },
+  {
+    "customField": {
+      "name": "aceita_marketing",
+      "valueType": "BOOLEAN"
+    }
+  },
+  {
+    "customField": {
+      "name": "categoria_preferida",
+      "valueType": "STRING"
+    }
+  },
+  {
+    "customField": {
+      "name": "valor_total_compras",
+      "valueType": "NUMBER"
+    }
+  }
+]
